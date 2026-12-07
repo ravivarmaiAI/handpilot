@@ -1,0 +1,21 @@
+{
+  "gestures": {
+    "thumbs_up": "system:volume_up",
+    "thumbs_down": "system:volume_down",
+    "three": "system:start_menu",
+    "four": "system:keyboard",
+    "rock": "run:explorer.exe",
+    "shaka": "system:screenshot",
+    "swipe_left": "system:switch_window",
+    "swipe_right": "keys:ctrl+tab",
+    "swipe_up": "system:task_view",
+    "swipe_down": "system:show_desktop"
+  },
+  "tuning": {
+    "smoothing": 0.35,
+    "reach": 0.55,
+    "scroll_speed": 1.0,
+    "hold_ms": 600,
+    "hand": "any"
+  }
+}

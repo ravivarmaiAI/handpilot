@@ -1,0 +1,18 @@
+# build output
+build/
+dist/
+*.exe
+*.pkg
+*.pyz
+*.toc
+__pycache__/
+*.pyc
+# local runtime
+*.log
+venv/
+.venv/
+# editor / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
